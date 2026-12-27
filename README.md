@@ -1,51 +1,21 @@
-# Hi, I'm Alan 👋
- 
-**Automotive cybersecurity engineer turned product and program builder.**
-Currently pursuing my Master of Engineering Management at **Cornell University** (Ithaca, NY), with a focus on Technical Product Management and Technical Program Management.
- 
----
- 
-## What I'm up to
- 
-- Cornell MEM student, Fall 2026 cohort
-- Moving from hands-on security engineering into TPM / TPgM roles
-- Working on team projects around product strategy, remote-team trust, and consumer apps
-- Still tinkering with embedded and automotive security on the side
-## Background
- 
-- **Marelli (via Tata Elxsi):** Cybersecurity software tester
-- **JLR:** Penetration tester
-- **CEG Tech Forum, Anna University:** Student Director, led 150+ students across 14+ projects
-- **Autonomous agricultural spraying drone:** Led a 16-person cross-domain team and owned the budget
-- **Education:** BE in Electronics and Communication Engineering, College of Engineering Guindy (CEG), Anna University
-## Tech and tools
- 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![ARM](https://img.shields.io/badge/ARM_Assembly-0091BD?style=for-the-badge&logo=arm&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
- 
-**Security:** Secure boot, penetration testing, reverse engineering (Ghidra, Binwalk), Metasploit
-**Automotive protocols:** CAN, LIN, FlexRay, Automotive Ethernet, UDS, XCP
-**Workflow and product:** n8n automation, Notion, Miro, monday.com
- 
-## Highlights
- 
-| Area | What I've done |
-| --- | --- |
-| Automotive cybersecurity | Tested and attacked in-vehicle systems for OEM and Tier-1 programs |
-| Leadership | Led student engineering teams and a 16-person cross-domain drone project |
-| Product and program | Building toward TPM roles through Cornell MEM coursework and team projects |
- 
----
- 
-## About me
- 
-- **Name:** Sahai Jordi Alan Anbu K.
-- **Based in:** Ithaca, NY
-- **Credits on my work:** SJAlanA
-- **LinkedIn:** [https://www.linkedin.com/in/sahaijordialan](https://www.linkedin.com/in/sahaijordialan)
-- **Email:** sahaijordialan@gmail.com
-- **Portfolio:** [https://sjalana.github.io/portfolio-website/](https://sjalana.github.io/portfolio-website/)
+<a href="https://sjalan.dev"><img src="assets/banner.svg" width="100%" alt="S J Alan Anbu Kulandainathan. I tested the computers inside cars. sjalan.dev"></a>
+
+I spent 18 months hunting for security holes in car computers before they reached the road. Now I'm at Cornell for an M.Eng. in Engineering Management, moving into **technical program and product management**.
+
+Here's a car, taken apart to show what I do. [The one on my site is in 3D.](https://sjalan.dev)
+
+<a href="https://sjalan.dev"><img src="assets/exploded.svg" width="100%" alt="A car taken apart, with each part labelled. Body: leadership, 150+ students across 14+ projects. Driver-assist computer: AI systems, agents that leave the decision to a person. ECU: automotive security, 18 months testing ECUs for JLR and Marelli. Wiring: program management, teams, risks and gates on one plan. Chassis: engineering, Python, C, C++ and an electronics degree."></a>
+
+### On the workbench
+
+- [**Risk Radar**](https://github.com/SJAlanA/riskradar): Six AI agents watch news, sanctions and weather for supplier trouble. Caught 2 of 6 planted disruptions, 24 days early on average. The baseline caught none.
+- [**SilverFile**](https://github.com/SJAlanA/kushim-silverfile-team3): Drafts a tax return for older adults, then has a separate agent try to prove it wrong. A volunteer has the last word.
+- [**job-search-mcp**](https://github.com/SJAlanA/job-search-mcp): Lets Claude read my inbox and keep my job tracker up to date, interviews included.
+
+<sub>Risk Radar and SilverFile are Cornell team projects. My part in each, and the work I can't open-source, is on <a href="https://sjalan.dev">sjalan.dev</a>.</sub>
+
+### Say hello
+
+Available full-time from mid-2027 and open to relocating.
+
+**[Portfolio](https://sjalan.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/sahaijordialan)** &nbsp;·&nbsp; **[Email](mailto:sahaijordialan@gmail.com)**
